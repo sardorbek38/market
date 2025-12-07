@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Liked Pets</title>
+</head>
+<body>
+
+<nav>
+  <div class="logo">PetMarket</div>
+  <input type="text" placeholder="Search for pets...">
+  <ul>
+    <li><a href="buy.html">Buy</a></li>
+    <li><a href="sell.html">Sell</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="likes.html" id="likeBtn">❤</a></li>
+    <li><a href="signup.html" id="accountBtn">👤</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+    <h1>Your Liked Pets</h1>
+    <div id="pets"></div>
+</div>
+
+<script>
+let allPets = [
+  { id:1, name:"Luna", type:"Golden Retriever", price:100 },
+  { id:2, name:"Whiskers", type:"Persian Cat", price:80 }
+];
+
+let liked = JSON.parse(localStorage.getItem("likedPets")) || [];
+
+let box = document.getElementById("pets");
+
+liked.forEach(id => {
+    let p = allPets.find(x => x.id === id);
+    box.innerHTML += `
+        <div class="card">
+            <h2>${p.name}</h2>
+            <p>${p.type}</p>
+            <p>${p.price}$</p>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>

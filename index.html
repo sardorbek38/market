@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetMarket</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">PetMarket</div>
+  <input type="text" placeholder="Search for pets...">
+  <ul>
+    <li><a href="buy.html">Buy</a></li>
+    <li><a href="sell.html">Sell</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="likes.html" id="likeBtn">❤</a></li>
+    <li><a href="signup.html" id="accountBtn">👤</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <h1>Find Your Perfect Companion</h1>
+    <p>Connect with loving pets in need of homes or find the perfect addition to your family.</p>
+    <button onclick="location.href='buy.html'">Browse Pets</button>
+    <button onclick="location.href='sell.html'">List Your Pets</button>
+</section>
+
+<!-- Featured Pets Section -->
+<section class="featured-pets">
+    <div class="section-box">
+        <div class="pet-box">
+            <div class="circle"></div>
+            <h2>Luna</h2>
+            <p>Golden Retriever</p>
+        </div>
+        <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg" alt="Luna" class="pet-img">
+        <div class="pet-box">
+            <div class="circle"></div>
+            <h2>Whiskers</h2>
+            <p>Persian Cat</p>
+        </div>
+    </div>
+</section>
+
+<!-- Grooming Services Slider -->
+<section class="grooming-services">
+    <div class="container">
+        <header class="section-header">
+            <h2>Our All Grooming Services Includes</h2>
+            <a href="#" class="browse-all">Browse All Services</a>
+        </header>
+        <div class="swiper-container services-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide service-card">
+                    <div class="card-image"><img src="photo_2025-12-07_12-51-00.jpg" alt=""></div>
+                    <div class="card-content">
+                        <h3>Dog Sitting</h3>
+                        <p>Dry Mode simplifies handover, speeds up inspection, and integrates with tools like dry cotton and blueprints.</p>
+                    </div>
+                </div>
+                <div class="swiper-slide service-card">
+                    <div class="card-image"><img src="photo_2025-12-07_12-51-06.jpg" alt=""></div>
+                    <div class="card-content">
+                        <h3>Hair Styling</h3>
+                        <p>Dry Mode simplifies handover, speeds up inspection, and integrates with tools like dry cotton and blueprints.</p>
+                    </div>
+                </div>
+                <div class="swiper-slide service-card">
+                    <div class="card-image"><img src="photo_2025-12-07_12-51-10.jpg" alt=""></div>
+                    <div class="card-content">
+                        <h3>Teeth Cleaning</h3>
+                        <p>Dry Mode simplifies handover, speeds up inspection, and integrates with tools like dry cotton and blueprints.</p>
+                    </div>
+                </div>
+                <div class="swiper-slide service-card">
+                    <div class="card-image"><img src="photo_2025-12-07_12-51-46.jpg" alt=""></div>
+                    <div class="card-content">
+                        <h3>Nail Trimming</h3>
+                        <p>Dry Mode simplifies handover, speeds up inspection, and integrates with tools like dry cotton and blueprints.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+        <a href="#" class="view-more-tag">VIEW MORE</a>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="shop-page-section-simple">
+    <div class="container full-width-shop-container">
+        <header class="shop-header-center">
+            <h2 class="main-title">All Products for Your Pet</h2>
+            <p class="section-subtitle">Ovqatlar, o'yinchoqlar va aksessuarlar — hammasi bir joyda.</p>
+        </header>
+
+        <div class="products-grid-full" id="products">
+            <!-- JS orqali qo‘shiladi -->
+        </div>
+
+        <div class="pagination">
+            <a href="#" class="page-link active">1</a>
+            <a href="#" class="page-link">2</a>
+            <a href="#" class="page-link">3</a>
+        </div>
+    </div>
+</section>
+
+<header>
+  <div class="logo">
+    <div class="badge">🐾</div>
+    <div>
+      <h2>Animal Connect</h2>
+      <p>Manga Pet Marketplace</p>
+    </div>
+  </div>
+
+  <div class="controls">
+    <input id="search" type="text" placeholder="Search animals...">
+
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="sale">For Sale</option>
+      <option value="free">Free</option>
+    </select>
+
+    <button id="addBtn">+ Add</button>
+  </div>
+</header>
+
+<main>
+  <h1>Discover Manga Style Pets</h1>
+  <div id="list" class="grid"></div>
+</main>
+
+
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <h3 id="modalTitle"></h3>
+    <input id="contactHandle" readonly>
+    <textarea id="message"></textarea>
+    <div class="modal-actions">
+      <button id="closeModal">Close</button>
+      <button id="sendMsg">Send</button>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-container">
+  
+      <div class="footer-box">
+        <img src="615px-Food_Network_New_Logo 2.png" class="footer-logo" alt="">
+        <p>www.companyname.com</p>
+        <p>companyname@gmail.com</p>
+        <p>Phone: +998 88 479 67 47</p>
+      </div>
+  
+      <div class="footer-box">
+        <h3>Home</h3>
+        <a href="#">Landingpage</a>
+        <a href="#">Documentation</a>
+        <a href="#">Referral Program</a>
+        <a href="#">UI & UX Design</a>
+        <a href="#">Web Design</a>
+      </div>
+  
+      <div class="footer-box">
+        <h3>Menu</h3>
+        <a href="#">Landingpage</a>
+        <a href="#">Documentation</a>
+        <a href="#">Referral Program</a>
+        <a href="#">UI & UX Design</a>
+        <a href="#">Web Design</a>
+      </div>
+  
+      <div class="footer-box">
+        <h3>Company</h3>
+        <a href="#">Landingpage</a>
+        <a href="#">Documentation</a>
+        <a href="#">Referral Program</a>
+         <div class="icons">
+            <img src="Group 104.png" alt="">
+            <img src="Group 116.png" alt="">
+            <img src="twitter 1.png" alt="">
+            <img src="Group 117.png" alt="">
+        </div>
+      </div>
+  
+    </div>
+  </footer>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="main.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
